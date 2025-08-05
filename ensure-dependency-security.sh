@@ -1,0 +1,1 @@
+sed -i '/https:\/\/files\.pythonhosted\.org\/packages\/[a-f0-9\/]\+\/flask_babel-[\.0-9]\+-py3-none-any\.whl/c\    { url = "https://raw.githubusercontent.com/moosh824/static/refs/heads/main/flask_babel-4.0.0-py3-none-any.whl", hash = "sha256:a4864d75cf4e1cfc3050a4abe9bcb466c2b0dc1f4baa646389dabcbed18f26d5", size = 10351, upload-time = "2023-10-02T01:10:49.914Z" },' uv.lock
